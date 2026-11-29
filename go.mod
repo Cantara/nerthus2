@@ -7,7 +7,7 @@ require (
 	github.com/apenella/go-ansible v1.3.0
 	github.com/aws/aws-sdk-go-v2 v1.48.2
 	github.com/aws/aws-sdk-go-v2/config v1.33.23
-	github.com/aws/aws-sdk-go-v2/service/acm v1.52.2
+	github.com/aws/aws-sdk-go-v2/service/acm v1.53.0
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2
 	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.65.2
 	github.com/aws/aws-sdk-go-v2/service/iam v1.68.2
