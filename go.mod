@@ -13,7 +13,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/iam v1.72.6
 	github.com/aws/aws-sdk-go-v2/service/rds v1.139.5
 	github.com/aws/aws-sdk-go-v2/service/route53 v1.76.5
-	github.com/aws/smithy-go v1.33.1
+	github.com/aws/smithy-go v1.34.0
 	github.com/cantara/bragi v0.8.0
 	github.com/cantara/gober v0.18.8
 	github.com/gin-gonic/gin v1.12.0
